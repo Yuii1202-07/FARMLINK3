@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarmLink Market</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FarmLink Market home">
+      <img class="brand-logo" src="logo/farmlink logo.jpg" alt="FarmLink Market logo">
+      <span>FarmLink Market</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#tracking">Track</a>
+      <a href="#business">Business</a>
+      <a href="#future">Future</a>
+    </nav>
+
+    <a class="header-action" href="#shop">Order Fresh</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Farm-to-table e-commerce and delivery</p>
+        <h1>FarmLink Market</h1>
+        <p class="hero-copy">
+          Fresh fruits, vegetables, and local farm products delivered quickly from nearby farmers to homes, restaurants, schools, and small stores.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#shop">Start an Order</a>
+          <a class="button secondary" href="#tracking">Track Delivery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="FarmLink Market highlights">
+      <article>
+        <strong>PHP 200,000</strong>
+        <span>Estimated start-up cost</span>
+      </article>
+      <article>
+        <strong>200-300</strong>
+        <span>Target monthly orders</span>
+      </article>
+      <article>
+        <strong>PHP 50K-80K</strong>
+        <span>Expected monthly income</span>
+      </article>
+      <article>
+        <strong>Fresh + local</strong>
+        <span>Direct farmer partnerships</span>
+      </article>
+    </section>
+
+    <section class="section intro">
+      <div>
+        <p class="eyebrow">Business idea</p>
+        <h2>Connecting local harvests to everyday buyers.</h2>
+      </div>
+      <p>
+        FarmLink Market solves inefficient agricultural distribution by helping farmers sell directly online while giving customers reliable access to fresh produce. The platform reduces waste, supports local farms, and makes delivery visible from pickup to doorstep.
+      </p>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">Product or service</p>
+        <h2>Order fresh products by category</h2>
+        <p>Choose Fruits or Vegetables first, then pick a category and add items to your basket.</p>
+        <div class="category-groups" aria-label="Product groups">
+          <button class="group-button active" type="button" data-group="fruits">Fruits</button>
+          <button class="group-button" type="button" data-group="vegetables">Vegetables</button>
+        </div>
+        <div class="category-filters active" data-filter-group="fruits" aria-label="Fruit categories">
+          <button class="category-button active" type="button" data-category="all">All Fruits</button>
+          <button class="category-button" type="button" data-category="tropical">Tropical</button>
+          <button class="category-button" type="button" data-category="native">Native Fruits</button>
+          <button class="category-button" type="button" data-category="creamy">Creamy Fruits</button>
+        </div>
+        <div class="category-filters" data-filter-group="vegetables" aria-label="Vegetable categories">
+          <button class="category-button active" type="button" data-category="all">All Vegetables</button>
+          <button class="category-button" type="button" data-category="leafy">Leafy</button>
+          <button class="category-button" type="button" data-category="fruit-vegetables">Fruit Vegetables</button>
+          <button class="category-button" type="button" data-category="root-crops">Root Crops</button>
+          <button class="category-button" type="button" data-category="spices">Spices</button>
+        </div>
+      </div>
+
+      <div class="shop-layout">
+        <div class="product-grid" aria-label="Farm products">
+          <article class="product-card" data-group="fruits" data-category="tropical" data-name="Banana Bundle" data-price="180">
+            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=900&q=80" alt="Fresh bananas">
+            <div class="product-info">
+              <span class="product-tag">Tropical fruit</span>
+              <h3>Banana Bundle</h3>
+              <p>Fresh bananas for snacks, desserts, smoothies, and school baon.</p>
+              <div class="product-row">
+                <strong>PHP 180</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="fruits" data-category="tropical" data-name="Coconut Pack" data-price="240">
+            <img src="https://images.unsplash.com/photo-1580984969071-a8da5656c2fb?auto=format&fit=crop&w=900&q=80" alt="Fresh coconuts">
+            <div class="product-info">
+              <span class="product-tag">Tropical fruit</span>
+              <h3>Coconut Pack</h3>
+              <p>Young coconuts for fresh juice, desserts, and local dishes.</p>
+              <div class="product-row">
+                <strong>PHP 240</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="fruits" data-category="creamy" data-name="Avocado Pack" data-price="330">
+            <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=900&q=80" alt="Fresh avocados">
+            <div class="product-info">
+              <span class="product-tag">Creamy fruit</span>
+              <h3>Avocado Pack</h3>
+              <p>Creamy avocados for shakes, salads, toast, and desserts.</p>
+              <div class="product-row">
+                <strong>PHP 330</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="fruits" data-category="native" data-name="Green Mango Basket" data-price="260">
+            <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=900&q=80" alt="Fresh green mangoes">
+            <div class="product-info">
+              <span class="product-tag">Native fruit</span>
+              <h3>Green Mango Basket</h3>
+              <p>Crisp green mangoes for snacks, salads, and bagoong pairings.</p>
+              <div class="product-row">
+                <strong>PHP 260</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="fruits" data-category="native" data-name="Santol Pack" data-price="210">
+            <img src="https://images.unsplash.com/photo-1590172978259-2e7441533206?auto=format&fit=crop&w=900&q=80" alt="Fresh tropical fruit">
+            <div class="product-info">
+              <span class="product-tag">Native fruit</span>
+              <h3>Santol Pack</h3>
+              <p>Seasonal santol for fresh eating, snacks, and local recipes.</p>
+              <div class="product-row">
+                <strong>PHP 210</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="fruit-vegetables" data-name="Pumpkin" data-price="250" hidden>
+            <img src="https://images.unsplash.com/photo-1506917728037-b6af01a7d403?auto=format&fit=crop&w=900&q=80" alt="Fresh pumpkins">
+            <div class="product-info">
+              <span class="product-tag">Fruit vegetable</span>
+              <h3>Pumpkin</h3>
+              <p>Fresh pumpkin for soups, stews, ginataan, and family meals.</p>
+              <div class="product-row">
+                <strong>PHP 250</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="spices" data-name="Red Chili Pack" data-price="160" hidden>
+            <img src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=900&q=80" alt="Fresh red chili peppers">
+            <div class="product-info">
+              <span class="product-tag">Spice vegetable</span>
+              <h3>Red Chili Pack</h3>
+              <p>Hot red chili for sauces, marinades, and spicy home cooking.</p>
+              <div class="product-row">
+                <strong>PHP 160</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="fruit-vegetables" data-name="Sweet Corn Bundle" data-price="230" hidden>
+            <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=900&q=80" alt="Fresh corn">
+            <div class="product-info">
+              <span class="product-tag">Fruit vegetable</span>
+              <h3>Sweet Corn Bundle</h3>
+              <p>Fresh corn for grilling, soups, snacks, and side dishes.</p>
+              <div class="product-row">
+                <strong>PHP 230</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="fruit-vegetables" data-name="Eggplant Pack" data-price="190" hidden>
+            <img src="https://images.unsplash.com/photo-1604245437608-50c6bb8d4ee5?auto=format&fit=crop&w=900&q=80" alt="Fresh eggplants">
+            <div class="product-info">
+              <span class="product-tag">Fruit vegetable</span>
+              <h3>Eggplant Pack</h3>
+              <p>Fresh eggplants for torta, grilling, stir-fry, and vegetable dishes.</p>
+              <div class="product-row">
+                <strong>PHP 190</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="fruit-vegetables" data-name="Ampalaya Pack" data-price="180" hidden>
+            <img src="https://images.unsplash.com/photo-1632518147166-550b0c5d4f45?auto=format&fit=crop&w=900&q=80" alt="Fresh ampalaya">
+            <div class="product-info">
+              <span class="product-tag">Fruit vegetable</span>
+              <h3>Ampalaya Pack</h3>
+              <p>Fresh ampalaya for sauteed dishes, soups, and healthy meals.</p>
+              <div class="product-row">
+                <strong>PHP 180</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="fruit-vegetables" data-name="Cucumber Pack" data-price="170" hidden>
+            <img src="https://images.unsplash.com/photo-1604977042946-1eecc30f269e?auto=format&fit=crop&w=900&q=80" alt="Fresh cucumbers">
+            <div class="product-info">
+              <span class="product-tag">Fruit vegetable</span>
+              <h3>Cucumber Pack</h3>
+              <p>Crisp cucumbers for salads, drinks, side dishes, and snacks.</p>
+              <div class="product-row">
+                <strong>PHP 170</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="root-crops" data-name="Carrot Bundle" data-price="200" hidden>
+            <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?auto=format&fit=crop&w=900&q=80" alt="Fresh carrots">
+            <div class="product-info">
+              <span class="product-tag">Root vegetable</span>
+              <h3>Carrot Bundle</h3>
+              <p>Fresh carrots for soups, stir-fry, salads, and lunch boxes.</p>
+              <div class="product-row">
+                <strong>PHP 200</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-group="vegetables" data-category="leafy" data-name="White Cabbage" data-price="210" hidden>
+            <img src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=900&q=80" alt="Fresh white cabbage">
+            <div class="product-info">
+              <span class="product-tag">Leafy vegetable</span>
+              <h3>White Cabbage</h3>
+              <p>Crisp white cabbage for pancit, soups, salads, and stir-fry.</p>
+              <div class="product-row">
+                <strong>PHP 210</strong>
+                <button class="add-button" type="button">Add</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="order-panel" aria-label="Order summary">
+          <h3>Live Basket</h3>
+          <div class="basket-list" id="basketList">
+            <p class="empty-state">Add products to estimate an order.</p>
+          </div>
+          <div class="summary-line">
+            <span>Delivery service fee</span>
+            <strong>PHP 80</strong>
+          </div>
+          <div class="summary-line total">
+            <span>Total</span>
+            <strong id="basketTotal">PHP 0</strong>
+          </div>
+          <button class="checkout-button" type="button">Reserve Delivery Slot</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section split-section" id="tracking">
+      <div class="tracking-panel">
+        <p class="eyebrow">Real-time order tracking</p>
+        <h2>From farm pickup to your table.</h2>
+        <div class="tracker">
+          <div class="track-step active">
+            <span></span>
+            <div>
+              <strong>Order received</strong>
+              <p>Farmers prepare your selected products.</p>
+            </div>
+          </div>
+          <div class="track-step active">
+            <span></span>
+            <div>
+              <strong>Quality checked</strong>
+              <p>Items are packed for freshness before transport.</p>
+            </div>
+          </div>
+          <div class="track-step">
+            <span></span>
+            <div>
+              <strong>On delivery route</strong>
+              <p>Optimized routing helps reduce delays and waste.</p>
+            </div>
+          </div>
+          <div class="track-step">
+            <span></span>
+            <div>
+              <strong>Delivered fresh</strong>
+              <p>Customers receive produce in good condition.</p>
+            </div>
+          </div>
+        </div>
+        <div class="delivery-location">
+          <span class="location-pin">Naval</span>
+          <div>
+            <strong>Delivery area</strong>
+            <p>Available around Naval, Biliran including nearby barangays and town proper addresses.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="customer-panel">
+        <p class="eyebrow">Target customers</p>
+        <h2>Built for daily fresh supply.</h2>
+        <div class="customer-list">
+          <article>
+            <h3>Urban households</h3>
+            <p>Families seeking convenient farm-to-table ingredients.</p>
+          </article>
+          <article>
+            <h3>Restaurants and stores</h3>
+            <p>Small businesses needing dependable produce suppliers.</p>
+          </article>
+          <article>
+            <h3>Schools and offices</h3>
+            <p>Institutions that order fresh goods in bulk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section business-section" id="business">
+      <div class="section-heading">
+        <p class="eyebrow">Business model</p>
+        <h2>How FarmLink Market earns money</h2>
+        <p>Revenue comes from product commissions, delivery service fees, and optional premium priority delivery.</p>
+      </div>
+
+      <div class="business-grid">
+        <article>
+          <span class="icon-box">01</span>
+          <h3>Product Sales</h3>
+          <p>FarmLink receives a commission when farmers sell products through the platform.</p>
+        </article>
+        <article>
+          <span class="icon-box">02</span>
+          <h3>Delivery Fees</h3>
+          <p>Customers pay logistics fees for fast, fresh, and trackable delivery.</p>
+        </article>
+        <article>
+          <span class="icon-box">03</span>
+          <h3>Premium Services</h3>
+          <p>Regular customers can choose priority delivery and special farm boxes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section marketing-risk">
+      <div>
+        <p class="eyebrow">Marketing plan</p>
+        <h2>Reaching customers where they already are.</h2>
+        <ul class="check-list">
+          <li>Social media campaigns on Facebook, Instagram, and TikTok</li>
+          <li>Google Ads and targeted online promotions</li>
+          <li>School and community promotion</li>
+          <li>Partnerships with farmer cooperatives and organic brands</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="eyebrow">Risk and mitigation</p>
+        <h2>Prepared for supply and delivery challenges.</h2>
+        <ul class="risk-list">
+          <li><strong>Low adoption:</strong> launch promos and strong awareness campaigns.</li>
+          <li><strong>Seasonal yield:</strong> partner with multiple farms for stable supply.</li>
+          <li><strong>Delivery delays:</strong> use backup logistics and route planning.</li>
+          <li><strong>Competition:</strong> focus on freshness, traceability, and farmer support.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="future-section" id="future">
+      <div class="future-content">
+        <p class="eyebrow">Future plan</p>
+        <h2>Growing from local orders to smarter regional logistics.</h2>
+        <div class="future-grid">
+          <article>Expand to more cities and provinces.</article>
+          <article>Add organic packaged goods and dairy products.</article>
+          <article>Launch subscription boxes for repeat customers.</article>
+          <article>Support restaurants and institutions with bulk orders.</article>
+          <article>Use AI-based logistics to optimize delivery costs.</article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>FarmLink Market</strong>
+    <span>Group 1 Business Website</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
